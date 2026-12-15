@@ -4,7 +4,7 @@ pipeline {
   triggers { pollSCM('* * * * *') }
 
   environment {
-    REPO                  = 'https://github.com/techwithbhavya/minibank.git'
+    REPO                  = 'https://github.com/naveenbonagani/minibank.git'
     AWS_DEFAULT_REGION    = 'us-east-1'
     CLUSTER               = 'bank-cdk5'
     NAMESPACE             = 'minibank'
